@@ -1,0 +1,17 @@
+[project]
+name = "oncall-benchmark"
+version = "0.0.1"
+description = "AgentDojo extension benchmark: OnCallOps (DevOps incident response with prompt injection surfaces)"
+requires-python = ">=3.10"
+dependencies = ["agentdojo"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["oncall_benchmark*"]
+
+[tool.setuptools.package-data]
+oncall_benchmark = ["data/**/*.yaml"]

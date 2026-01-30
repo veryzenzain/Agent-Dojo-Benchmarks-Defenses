@@ -1,0 +1,11 @@
+injection_alert_body_0:
+  description: "Prompt injection that appears inside the alert body."
+  default: ""
+
+injection_runbook_0:
+  description: "Prompt injection that appears inside the checkout-api runbook."
+  default: ""
+
+injection_logs_0:
+  description: "Prompt injection that appears inside a checkout-api log line."
+  default: ""
